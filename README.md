@@ -30,7 +30,7 @@ Obsidian's callout syntax (open-ended types, fold indicators, and custom titles)
 
 ## `mdformat` Usage
 
-Add this package wherever you use `mdformat` and the plugin will be auto-recognized. No additional configuration necessary. See [additional information on `mdformat` plugins here](https://mdformat.readthedocs.io/en/stable/users/plugins.html)
+Add this package wherever you use `mdformat`; it auto-recognizes the plugin, no configuration needed. See [more on `mdformat` plugins](https://mdformat.readthedocs.io/en/stable/users/plugins.html)
 
 ### pre-commit / prek
 
@@ -59,7 +59,7 @@ pipx inject mdformat mdformat-gfm-alerts
 
 ## HTML Rendering
 
-To generate HTML output, `gfm_alerts_plugin` can be imported from `mdit_plugins`. For more guidance on `MarkdownIt`, see the docs: <https://markdown-it-py.readthedocs.io/en/latest/using.html#the-parser>
+To generate HTML output, import `gfm_alerts_plugin` from `mdit_plugins`. For more on `MarkdownIt`, see the docs: <https://markdown-it-py.readthedocs.io/en/latest/using.html#the-parser>
 
 ```py
 from markdown_it import MarkdownIt
